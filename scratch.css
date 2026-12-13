@@ -1,0 +1,55 @@
+/* Linden's scratch-page stylesheet, written from scratch. */
+:root {
+  --night: #101a2b;
+  --snow: #f5f8fb;
+  --ice: #dcecf4;
+  --blue: #25638a;
+  --orange: #e26d42;
+  --ink: #203040;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--snow);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  margin: 0;
+}
+a { color: var(--blue); font-weight: 700; }
+a:hover { color: var(--orange); }
+.scratch-nav {
+  align-items: center;
+  background: var(--night);
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 7%;
+}
+.scratch-nav a { color: #fff; margin-left: 1rem; text-decoration: none; }
+.scratch-nav .logo { font-size: 1.25rem; letter-spacing: .06em; margin-left: 0; }
+.hero {
+  background: linear-gradient(135deg, rgba(16, 26, 43, .72), rgba(37, 99, 138, .48)), url("assets/img/linden-skiing.jpg") center/cover;
+  color: #fff;
+  padding: 7rem 7%;
+}
+.hero h1 { font-family: Arial, Helvetica, sans-serif; font-size: clamp(2.8rem, 8vw, 6rem); line-height: 1; margin: 0; max-width: 780px; }
+.hero p { font-size: 1.25rem; max-width: 650px; }
+.hero-anchor { color: #fff; display: inline-block; font-family: Arial, Helvetica, sans-serif; font-size: .95rem; margin-top: .75rem; }
+.hero-anchor:hover { color: #ffd2bd; }
+.eyebrow { color: #ffd2bd; font: 700 .76rem Arial, Helvetica, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
+.page-wrap { margin: 0 auto; max-width: 1120px; padding: 4rem 7%; }
+.content-card { background: #fff; border-radius: 18px; box-shadow: 0 12px 35px rgba(16, 26, 43, .1); margin-bottom: 2rem; padding: clamp(1.5rem, 4vw, 3rem); }
+.content-card h2 { color: var(--night); font-family: Arial, Helvetica, sans-serif; font-size: 2rem; line-height: 1.15; }
+.content-card h3 { color: var(--blue); font-family: Arial, Helvetica, sans-serif; }
+.ski-image { border-radius: 12px; display: block; margin: 1.5rem 0; max-height: 420px; object-fit: cover; width: 100%; }
+.nested-list { background: var(--ice); border-left: 5px solid var(--orange); padding: 1.25rem 2rem; }
+.nested-list > li { margin-bottom: .75rem; }
+.nested-list ul { margin-top: .35rem; }
+.embed-frame { aspect-ratio: 16 / 9; border: 0; display: block; width: 100%; }
+.video-frame { border-radius: 12px; box-shadow: 0 8px 20px rgba(16,26,43,.16); overflow: hidden; }
+.tableau-frame { background: #fff; border: 1px solid #c7d8e2; min-height: 700px; width: 100%; }
+.back-to-top { display: inline-block; font-family: Arial, Helvetica, sans-serif; margin-top: 1rem; }
+footer { background: var(--night); color: #dcecf4; padding: 2rem 7%; }
+footer a { color: #ffd2bd; }
+@media (max-width: 700px) { .scratch-nav { align-items: flex-start; flex-direction: column; gap: .75rem; } .scratch-nav a { margin-left: 0; margin-right: .8rem; } .hero { padding: 5rem 7%; } .tableau-frame { min-height: 560px; } }
